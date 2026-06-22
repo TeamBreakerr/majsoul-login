@@ -1,0 +1,7 @@
+# local debugging artifacts — never commit these
+.creds
+.venv/
+debug*/
+__pycache__/
+*.pyc
+.DS_Store
