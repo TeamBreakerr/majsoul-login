@@ -104,6 +104,9 @@ def login_one(index, email, passwd):
     options.add_argument("--no-sandbox")
     options.add_argument("--disable-dev-shm-usage")
     options.add_argument("--window-size=1280,800")
+    # --headless=new can route page audio to the system; mute this Chrome
+    # instance so the Majsoul login BGM stays silent (does not touch system audio).
+    options.add_argument("--mute-audio")
     options.add_experimental_option("excludeSwitches", ["enable-automation"])
     options.add_experimental_option("useAutomationExtension", False)
 
